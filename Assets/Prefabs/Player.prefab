@@ -333,7 +333,7 @@ MonoBehaviour:
   jumpImpulse: 8
   acceleration: 10
   braking: 10
-  maxSpeed: 2
+  maxSpeed: 1000
   rotationSpeed: 15
 --- !u!114 &2465768224185181463
 MonoBehaviour:
@@ -348,6 +348,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   head: {fileID: 7454972474641984991}
+  deadHeight: -5
+  moveSpeed: 3
 --- !u!54 &8677193468516510515
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -387,4 +389,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5fcb1f846641259488ffb0b01a6ef9bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  punchForce: 10
+  maxPunchForce: 500

@@ -16,4 +16,9 @@ public class PlayerAvatarView : MonoBehaviour
         manager.lookAngle = 0;
         manager.tiltAngle = 0;
     }
+
+    void OnDestroy()
+    { // プレイヤー死亡時、カメラホルダーも破棄
+        Destroy(camHolder);
+    }
 }

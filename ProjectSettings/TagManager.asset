@@ -3,7 +3,13 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - GameManager
+  - Fade
+  - Timer
+  - Score
+  - Power
+  - Result
   layers:
   - Default
   - TransparentFX

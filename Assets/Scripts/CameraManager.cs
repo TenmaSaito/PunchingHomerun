@@ -29,8 +29,8 @@ public class CameraManager : MonoBehaviour {
 
 	public void Init()
 	{
-		camTrans = Camera.main.transform;
-		pivot = camTrans.parent;
+		camTrans = GameObject.FindGameObjectWithTag("MainCamera").transform;
+		pivot = gameObject.transform.GetChild(0);
 	}
 
 	void FollowTarget(float d)
